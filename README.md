@@ -1,5 +1,10 @@
 ### City Hunter App
-App for experimenting with Next.js + tRPC + Edge Functions + PlanetScale DB serverless driver + Clerk Authentication 
+
+> **⚠️ PROJEKT NENÍ NADÁLE UDRŽOVANÝ**
+>
+> Tento projekt již není aktivně udržovaný a jeho provoz byl ukončen. Repozitář je zachován pouze pro archivní účely.
+
+App for experimenting with Next.js + tRPC + Edge Functions + PlanetScale DB serverless driver + Clerk Authentication
 
 ### Database
 - I am using PlanetScale MySQL database. For certain reasons, it [doesn't support foreign keys](https://planetscale.com/docs/learn/operating-without-foreign-key-constraints)
